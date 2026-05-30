@@ -1,0 +1,26 @@
+{
+  "name": "arya-ai-chatbot-standalone",
+  "version": "1.0.0",
+  "description": "A clean, modern full-page AI chatbot called 'Arya AI' for the Aryabhata educational website, designed in an elegant black and gold Ancient Indian scientific aesthetic.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "aryabhata",
+    "chatbot",
+    "ai",
+    "gemini",
+    "education",
+    "history-of-science",
+    "ancient-india"
+  ],
+  "author": "Arya AI Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  }
+}

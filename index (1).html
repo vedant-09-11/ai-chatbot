@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arya AI - Aryabhata Interactive Chatbot</title>
+    <!-- Inter Font and Space Grotesk Font for premium elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Collapsible Chat History Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <button class="new-chat-btn" id="new-chat-sidebar-btn">
+                    <span class="sparkle-icon">✦</span>
+                    <span>New Chat</span>
+                </button>
+            </div>
+            
+            <div class="sidebar-section-title">
+                <span class="history-icon">📜</span>
+                <span>Chat History</span>
+            </div>
+
+            <!-- List of dynamic historical chats -->
+            <div class="history-list" id="history-list">
+                <!-- Appended dynamically via javascript -->
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="footer-branding">
+                    <span class="spinning-wheel">⚙</span>
+                    <span class="branding-text">ARYABHATA DIRECTORY</span>
+                </div>
+                <p class="footer-meta">Vedic Coordinate System (CE 499) Loaded</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <!-- Top Navbar -->
+            <header class="navbar">
+                <div class="navbar-left">
+                    <button class="toggle-sidebar-btn" id="toggle-sidebar-btn" aria-label="Toggle Sidebar">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+                    </button>
+                    <div class="brand">
+                        <span class="brand-name">Arya AI</span>
+                        <span class="badge">v2.1</span>
+                    </div>
+                </div>
+                
+                <div class="navbar-center">
+                    <span class="navbar-title">Aryabhata Educational Chatbot</span>
+                </div>
+
+                <div class="navbar-right">
+                    <button class="new-chat-btn-nav" id="new-chat-nav-btn">
+                        <span>✦</span>
+                        <span class="nav-btn-text">New Chat</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Chat Message Feed -->
+            <div class="chat-feed" id="chat-feed">
+                <!-- Welcome Area (Shown when conversation is empty) -->
+                <div class="welcome-container" id="welcome-container">
+                    <div class="emblem-wrapper">
+                        <div class="emblem-rings"></div>
+                        <span class="emblem-glyph">आ</span>
+                    </div>
+                    
+                    <h2 class="welcome-title">Arya AI</h2>
+                    <p class="welcome-desc">
+                        I am your intelligent educational assistant specializing in the mathematical and astronomical heritage of Aryabhata. Ask me about my mathematical works, approximations of Pi, or discoveries regarding day and night rotations.
+                      </p>
+
+                    <!-- Prompt Shortcut Starters -->
+                    <div class="starters-grid">
+                        <button class="starter-card" data-prompt="Who was Aryabhata?">
+                            <span class="card-tag">BIOGRAPHY</span>
+                            <span class="card-prompt">Who was Aryabhata?</span>
+                        </button>
+                        <button class="starter-card" data-prompt="How did he calculate Pi?">
+                            <span class="card-tag">MATHEMATICS</span>
+                            <span class="card-prompt">How did he calculate Pi?</span>
+                        </button>
+                        <button class="starter-card" data-prompt="Explain his Earth rotation theory.">
+                            <span class="card-tag">ASTRONOMY</span>
+                            <span class="card-prompt">Explain his Earth rotation theory.</span>
+                        </button>
+                        <button class="starter-card" data-prompt="What did he write in Aryabhatiya?">
+                            <span class="card-tag">LITERATURE</span>
+                            <span class="card-prompt">What did he write in Aryabhatiya?</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Messages container -->
+                <div class="messages-container" id="messages-container" style="display: none;">
+                    <!-- Dynamically populated -->
+                </div>
+                
+                <!-- Typing Indicator Skeletons -->
+                <div class="typing-indicator" id="typing-indicator" style="display: none;">
+                    <span class="typing-label">Analyzing Ancient Databanks...</span>
+                    <div class="dot-container">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Message Input Footbar -->
+            <footer class="input-footer">
+                <div class="input-wrapper">
+                    <textarea class="message-input" id="message-input" rows="1" placeholder="Ask about Aryabhata's Pi formula, eclipses, or life..."></textarea>
+                    <button class="send-btn" id="send-btn" disabled aria-label="Send Message">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </div>
+                <div class="disclaimer-row">
+                    <span>ENTER to send · SHIFT + ENTER for newline</span>
+                    <span>Arya AI v2.1 · Classical Indian Astronomy Directory</span>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Notification toast feedback -->
+    <div class="toast" id="toast">Copied to clipboard</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

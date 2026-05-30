@@ -1,0 +1,6 @@
+{
+  "name": "Aryabhata AI Education Platform",
+  "description": "An interactive, clean, and modern full-page educational AI chatbot where you can converse directly with the legendary mathematician and astronomer Aryabhata, styled in an elegant, geometric black and gold theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+# ==========================================
+# Arya AI - Environment Variables Configuration
+# Copy this file to '.env' and fill in your details
+# ==========================================
+
+# Google Gemini API Key
+# Sign up at Google AI Studio: https://aistudio.google.com
+GEMINI_API_KEY=your_actual_gemini_api_key_here
+
+# Runtime Port Configuration (Default is 3000)
+PORT=3000
